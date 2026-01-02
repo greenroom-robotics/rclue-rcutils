@@ -9,9 +9,9 @@ jobs:
       fail-fast: true
       matrix:
         job:
-          - runner: buildjet-4vcpu-ubuntu-2204
+          - runner: 4vcpu-ubuntu-2204
             arch: amd64
-          # - runner: buildjet-4vcpu-ubuntu-2204-arm
+          # - runner: 4vcpu-ubuntu-2204-arm
           #   arch: arm64
 
     name: Release - ${{ matrix.job.arch }}
